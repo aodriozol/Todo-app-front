@@ -1,19 +1,50 @@
 # React Todo App
 
-A simple and responsive Todo App built with React, TypeScript, and Tailwind CSS. This project is designed for beginners looking to understand React state management and component structure while implementing TypeScript for type safety.
+Responsive Todo App construida con React, TypeScript, y Tailwind CSS.
 
-Features
+📦 Funcionalidades
+🔐 Autenticación
 
-✅ Add new tasks
-✅ Mark tasks as completed
-✅ Delete tasks
-✅ Responsive UI with Tailwind CSS
-✅ Type-safe with TypeScript
+Registro de usuario
 
-Technologies Used
+Login con JWT
 
-- React – For building the UI
+Protección de rutas
 
-- TypeScript – For static typing and better development experience
+Persistencia de sesión con localStorage
 
-- Tailwind CSS – For efficient and responsive styling
+✅ Gestión de tareas
+
+Crear tareas
+
+Listar tareas del usuario logueado
+
+Editar título y descripción
+
+Marcar como completadas
+
+Eliminar tareas
+
+🧪 Testing
+
+Tests unitarios del frontend
+
+Mock de API con Vitest
+
+Tests de renderizado, creación y eliminación de tarea
+
+
+
+Instalar dependencias
+npm install
+
+Ejecutar frontend
+npm run dev
+
+
+Aplicación disponible en:
+
+http://localhost:5173
+
+🧪 Ejecutar tests
+npm run test
